@@ -1,4 +1,4 @@
-﻿## Interface: 120105, 50504, 11509, 16001
+﻿## Interface: 120107, 50504, 11509, 16001
 ## Title: ColorTools Class Colors
 ## Notes: Custom Class Colors
 ## Version: @project-version@
